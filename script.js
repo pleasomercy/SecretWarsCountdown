@@ -83,7 +83,7 @@ function tick() {
   el.secs.textContent = pad2(r.secs);
 
   if (r.done) {
-    document.querySelector("h1").textContent = "DOOMSDAY IS HERE";
+    document.querySelector("h1").textContent = "SECRET WARS IS HERE";
   }
 }
 
